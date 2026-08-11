@@ -1,0 +1,6 @@
+FTP Brute Force attempt from 192.168.10.12 user anonymous
+Multiple SSH failed login from 192.168.10.34
+Nmap port scan detected from 192.168.10.55
+Possible FTP login from 10.0.0.22
+Suspicious SSH connection attempt 10.0.0.45
+Portscan detected 172.16.0.8
